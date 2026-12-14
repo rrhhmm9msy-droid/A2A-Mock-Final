@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Algebra 2 Advanced Mock Final</title>
+<meta name="claude:search" content="A self-paced practice test for first-semester Algebra 2 Advanced with 37 multiple-choice questions. Includes practice mode with instant explanations, a timed-style exam mode, flashcards, a formula sheet, flagging, shuffle options, and a review list of missed and flagged questions. Like a quiz app or study guide.">
+<meta name="description" content="Algebra 2 Advanced first semester mock final: 37 questions with explanations, exam mode, flashcards and review.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#1b2430;--mute:#5d6b7a;--line:#d8dde3;--acc:#1f5c99;--ok:#1d7a46;--okbg:#e2f3e8;--bad:#b3261e;--badbg:#fbe6e4;--selbg:#e3eefa;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12171d;--card:#1b222b;--ink:#e8edf2;--mute:#9aa8b6;--line:#2f3a46;--acc:#6aaeea;--ok:#5fd08f;--okbg:#173524;--bad:#ff8a80;--badbg:#3d1e1b;--selbg:#1d3147}}
+:root[data-theme="dark"]{--bg:#12171d;--card:#1b222b;--ink:#e8edf2;--mute:#9aa8b6;--line:#2f3a46;--acc:#6aaeea;--ok:#5fd08f;--okbg:#173524;--bad:#ff8a80;--badbg:#3d1e1b;--selbg:#1d3147}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1{font:600 24px/1.25 Charter,Georgia,"Times New Roman",serif;margin:0 0 4px}
+h2{font:600 18px/1.3 Charter,Georgia,serif;margin:20px 0 8px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.stat b{display:block;font:600 22px/1.2 Charter,Georgia,serif}
+.stat span{font-size:12px;color:var(--mute)}
+.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:14px}
+.fill{height:100%;background:var(--acc);transition:width .35s ease}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tab{background:transparent;color:var(--ink);border:1.5px solid var(--line);border-radius:20px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.tab.on{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-bottom:12px;font-size:14px}
+.tog{cursor:pointer}
+.link{background:none;border:0;color:var(--acc);font:inherit;font-size:14px;cursor:pointer;text-decoration:underline;padding:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sec{color:var(--acc);font-weight:600;font-size:14px;margin:0 0 8px}
+.q{font:500 20px/1.4 Charter,Georgia,"Times New Roman",serif;margin:0 0 16px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 10px;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.opt b{min-width:1.4em;color:var(--mute)}
+.opt:disabled{cursor:default;color:var(--ink)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt.sel{border-color:var(--acc);background:var(--selbg)}
+.flag{background:none;color:var(--mute);border:1.5px solid var(--line);border-radius:16px;padding:3px 12px;font:inherit;font-size:13px;cursor:pointer;margin-bottom:8px}
+.flag.on{color:var(--bad);border-color:var(--bad)}
+.why{margin:6px 0 4px;padding:12px 14px;border-left:4px solid var(--acc);background:var(--bg);border-radius:6px}
+.why strong{display:block;margin-bottom:2px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.cnt{color:var(--mute);font-size:14px}
+.go{background:var(--acc);color:var(--bg);border:0;border-radius:10px;padding:11px 20px;font:600 16px system-ui,sans-serif;cursor:pointer}
+.go.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.go:disabled{opacity:.4;cursor:default}
+.score{font:600 44px/1.1 Charter,Georgia,serif;margin:4px 0}
+.rev{border-top:1px solid var(--line);padding:12px 0}
+.rev p{margin:2px 0}
+.mute{color:var(--mute)}
+.fcard{display:block;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:20px;font:inherit;cursor:pointer;min-height:150px}
+.fm{padding-left:20px;margin:0}
+.fm li{margin-bottom:6px}
+@media (max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Algebra 2 Advanced Mock Final</h1>
+<p class="sub">1st semester · Prerequisites and Chapters 1 to 3 · 37 questions, 3 points each</p>
+<div id="app"></div>
+</main>
+<script>
+var S=["Prerequisites","Chapter 1: Equations and Inequalities","Chapter 2: Functions and Graphs","Chapter 3: Polynomial Functions"];
+var Q=[
+["Simplify (2x³y⁻²)³ / (4x²y).",["2x⁷/y⁷","8x⁷/y⁷","2x⁵/y⁵","2x⁷y⁵"],0,"The numerator becomes 8x⁹y⁻⁶. Divide by 4x²y to get 2x⁷y⁻⁷, which is 2x⁷/y⁷."],
+["Simplify √72 − √18.",["√54","3√2","6√2","3√6"],1,"√72 = 6√2 and √18 = 3√2, so the difference is 3√2."],
+["Factor completely: 3x³ − 12x.",["3x(x² − 4)","3(x³ − 4x)","3x(x − 2)(x + 2)","3x(x − 2)²"],2,"Pull out 3x first, then factor x² − 4 as a difference of squares."],
+["Simplify (1/x + 1/y) ÷ (1/x − 1/y).",["(x + y)/(x − y)","(x + y)/(y − x)","1","(y − x)/(x + y)"],1,"Multiply the top and bottom by xy to get (y + x)/(y − x)."],
+["Solve: 3(x − 2) + 5 = 2x + 7.",["x = −8","x = 4","x = 12","x = 8"],3,"3x − 1 = 2x + 7, so x = 8."],
+["Solve: 3/(x − 1) = 2/(x + 2).",["x = −8","x = 8","x = −4","No solution"],0,"Cross-multiply: 3x + 6 = 2x − 2, so x = −8. It does not make a denominator zero."],
+["Solve: 2x² − 5x − 3 = 0.",["x = 1/2, −3","x = −1/2, −3","x = −1/2, 3","x = 1/2, 3"],2,"Factor as (2x + 1)(x − 3) = 0."],
+["Solve: x² + 6x + 13 = 0.",["x = −3 ± 4i","x = −3 ± 2i","x = 3 ± 2i","x = −6 ± 2i"],1,"The quadratic formula gives (−6 ± √−16)/2 = −3 ± 2i."],
+["Multiply: (3 + 2i)(4 − i).",["10 + 5i","14 − 5i","12 + 11i","14 + 5i"],3,"12 − 3i + 8i − 2i² = 12 + 5i + 2 = 14 + 5i, since i² = −1."],
+["Solve: √(x + 7) = x + 1.",["x = 2","x = −3","x = 2 and x = −3","No solution"],0,"Squaring gives x² + x − 6 = 0, so x = 2 or −3. Checking, x = −3 fails (2 ≠ −2)."],
+["Solve: |2x − 3| = 9.",["x = 3, 6","x = −6, 3","x = −3, 6","x = 6"],2,"Set 2x − 3 = 9 and 2x − 3 = −9, giving x = 6 and x = −3."],
+["Solve: −3x + 4 ≥ 13.",["x ≥ −3","x ≤ −3","x ≤ 3","x ≥ 3"],1,"−3x ≥ 9. Dividing by a negative flips the inequality, so x ≤ −3."],
+["Solve: −5 < 2x − 1 ≤ 7.",["−2 ≤ x < 4","−2 ≤ x ≤ 4","−4 < x ≤ 8","−2 < x ≤ 4"],3,"Add 1 to all parts: −4 < 2x ≤ 8. Divide by 2: −2 < x ≤ 4."],
+["Solve: x/(x − 3) = 3/(x − 3) + 2.",["No solution","x = 3","x = 0","x = −3"],0,"Multiplying through gives x = 3, but that makes the denominators zero, so it is extraneous."],
+["Which function is odd (symmetric about the origin)?",["f(x) = x⁴ − 2x²","f(x) = x³ − 5x","f(x) = x² + x","f(x) = |x| + 3"],1,"Odd means f(−x) = −f(x). Only x³ − 5x passes. x⁴ − 2x² and |x| + 3 are even."],
+["For f(x) = x² + 3x, find [f(x + h) − f(x)] / h.",["2x + 3","2x + 3h","2x + h + 3","2x + h − 3"],2,"The numerator simplifies to 2xh + h² + 3h. Divide by h to get 2x + h + 3."],
+["Domain and range of f(x) = |x|?",["D: [0, ∞); R: all reals","D: all reals; R: all reals","D: [0, ∞); R: [0, ∞)","D: all reals; R: [0, ∞)"],3,"Any x works as an input, but absolute value is never negative."],
+["A graph starts at a closed circle at (−3, −1), rises to a maximum at (1, 5), then falls to an open circle at (4, 2). Domain and range?",["D: [−3, 4); R: [−1, 5]","D: (−3, 4); R: [−1, 5]","D: [−3, 4]; R: [−1, 2]","D: [−3, 4); R: [−1, 2)"],0,"x goes from −3 (included) to 4 (not included). The lowest y is −1 and the highest is 5."],
+["Domain of f(x) = √(x − 4) / (x − 7)?",["[4, ∞)","(−∞, 7) ∪ (7, ∞)","[4, 7) ∪ (7, ∞)","(4, ∞)"],2,"The radicand needs x ≥ 4, and the denominator forbids x = 7."],
+["Where is f(x) = x² − 6x + 5 increasing and decreasing?",["Inc. (−∞, 3); dec. (3, ∞)","Dec. (−∞, 3); inc. (3, ∞)","Dec. (−∞, 5); inc. (5, ∞)","Dec. (−∞, −3); inc. (−3, ∞)"],1,"The vertex is at x = −b/2a = 3. The parabola opens up, so it falls before 3 and rises after."],
+["Transformations of f(x) = |x| that give g(x) = −|x + 2| + 3?",["Reflect x-axis, right 2, up 3","Reflect y-axis, left 2, up 3","Reflect x-axis, left 2, down 3","Reflect x-axis, left 2, up 3"],3,"The negative out front reflects over the x-axis. +2 inside shifts left 2. +3 outside shifts up 3."],
+["Slope-intercept equation of the line through (2, −1) and (5, 8)?",["y = 3x − 7","y = 3x + 7","y = (1/3)x − 7","y = 3x − 1"],0,"Slope = 9/3 = 3. Then y + 1 = 3(x − 2), so y = 3x − 7."],
+["Let f(x) = 2x + 1 and g(x) = x² − 3. Find f(g(x)).",["4x² + 4x − 2","2x² − 5","2x² − 3","2x² − 2"],1,"Substitute g into f: 2(x² − 3) + 1 = 2x² − 5. (Option A is g(f(x)).)"],
+["Using the same f and g, find g(f(2)).",["13","11","22","25"],2,"f(2) = 5, then g(5) = 25 − 3 = 22."],
+["Find the inverse of f(x) = 3x − 5.",["3x + 5","(x − 5)/3","1/(3x − 5)","(x + 5)/3"],3,"Write x = 3y − 5 and solve for y: y = (x + 5)/3."],
+["Center and radius of x² + y² − 6x + 4y − 12 = 0?",["(3, −2); r = 5","(−3, 2); r = 5","(3, −2); r = 25","(−3, 2); r = 25"],0,"Complete the square: (x − 3)² + (y + 2)² = 25. The radius is √25 = 5."],
+["Domain and range of f(x) = √(x + 2) − 1?",["D: [−2, ∞); R: [1, ∞)","D: [−2, ∞); R: [−1, ∞)","D: [2, ∞); R: [−1, ∞)","D: [−1, ∞); R: [−2, ∞)"],1,"√x shifts left 2 (domain starts at −2) and down 1 (range starts at −1)."],
+["Maximum or minimum of f(x) = −2x² + 8x + 1?",["Minimum 9 at x = 2","Maximum 9 at x = −2","Maximum 9 at x = 2","Maximum 1 at x = 0"],2,"The vertex is at x = −8/(2·−2) = 2, and f(2) = 9. Since a < 0, it is a maximum."],
+["Write f(x) = x² − 6x + 11 in vertex form.",["(x + 3)² + 2","(x − 3)² + 11","(x − 6)² + 2","(x − 3)² + 2"],3,"Complete the square: x² − 6x + 9 − 9 + 11 = (x − 3)² + 2."],
+["Divide: (x³ − 2x² − 5x + 6) ÷ (x − 3).",["x² + x − 2","x² − x − 2","x² + 5x + 10","x² + x − 2, remainder 6"],0,"Synthetic division with 3 gives coefficients 1, 1, −2 and remainder 0."],
+["Divide: (2x³ + x² − 4x + 5) ÷ (x + 2).",["2x² − 3x + 2","2x² − 3x + 2 + 1/(x + 2)","2x² − 3x + 2 − 1/(x + 2)","2x² + 5x + 6"],1,"Synthetic division with −2 gives 2, −3, 2 and remainder 1."],
+["End behavior of f(x) = −2x⁴ + 3x² − 1?",["Up left, up right","Down left, up right","Down left, down right","Up left, down right"],2,"Even degree with a negative leading coefficient: both ends fall."],
+["End behavior of f(x) = −x³ + 5x?",["Down left, up right","Up left, up right","Down left, down right","Up left, down right"],3,"Odd degree with a negative leading coefficient: rises on the left, falls on the right."],
+["Find all zeros of f(x) = x³ − 4x² − 9x + 36.",["4, 3, −3","−4, −3, 3","4, 9, −9","12, 3, −3"],0,"Factor by grouping: x²(x − 4) − 9(x − 4) = (x − 4)(x − 3)(x + 3)."],
+["Which describes f(x) = (x + 1)²(x − 2)?",["Touches at x = 2, crosses at x = −1; y-int −2","Touches at x = −1, crosses at x = 2; y-int −2","Touches at x = −1, crosses at x = 2; y-int 2","Crosses at both zeros; y-int −2"],1,"The squared factor (even multiplicity) touches the axis at −1. f(0) = (1)(−2) = −2."],
+["Solve: x⁴ − 5x² + 4 = 0.",["x = 1, 4","x = ±1, ±4","x = ±1, ±2","x = 1, 2"],2,"Factor as (x² − 1)(x² − 4) = 0, so x = ±1 and x = ±2."],
+["Solve: x³ − x² − 10x − 8 = 0.",["−4, 1, 2","4, 1, −2","4, −1, 2","4, −1, −2"],3,"x = −1 is a root. Dividing gives x² − 2x − 8 = (x − 4)(x + 2), so 4, −1, −2."]
+];
+
+var F=["Quadratic formula: x = (−b ± √(b² − 4ac)) / 2a","Imaginary unit: i² = −1; (a + bi)(c + di) = (ac − bd) + (ad + bc)i","Difference quotient: [f(x + h) − f(x)] / h","Slope: m = (y₂ − y₁)/(x₂ − x₁); point-slope: y − y₁ = m(x − x₁); slope-intercept: y = mx + b","Even: f(−x) = f(x), symmetric about the y-axis. Odd: f(−x) = −f(x), symmetric about the origin","Composite: (f∘g)(x) = f(g(x)). Inverse: swap x and y, then solve for y","Circle: (x − h)² + (y − k)² = r²; complete the square to find h, k, r","Parabola ax² + bx + c: vertex at x = −b/(2a); a < 0 gives a maximum, a > 0 a minimum","Leading Coefficient Test: even degree, ends match (up if a > 0, down if a < 0); odd degree, ends opposite","Synthetic division by (x − c): bring down the lead coefficient, multiply by c, add, repeat; the last number is the remainder","Radical and rational equations: always check answers for extraneous solutions"];
+var L="ABCD",ch=-1,st={},ex={},mode="practice",pos=0,epos=0,edone=false,fc=0,flip=false,armed=false,opt={unseen:false,sq:false,sa:false},ord=[],perm={};
+try{st=JSON.parse(localStorage.getItem("a2final"))||{}}catch(e){st={}}
+function save(){try{localStorage.setItem("a2final",JSON.stringify(st))}catch(e){}}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function btn(t,c,f,d){var b=el("button",c,t);b.onclick=f;if(d)b.disabled=true;return b}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function ent(n){return st[n]||(st[n]={})}
+function sec(n){return n<4?0:n<14?1:n<27?2:3}
+function build(){var a=[],u=[],s=[];for(var n=0;n<Q.length;n++)if(ch<0||sec(n)==ch)a.push(n);if(opt.sq)a=shuf(a);if(opt.unseen){a.forEach(function(n){(ent(n).a===undefined?u:s).push(n)});a=u.concat(s)}ord=a;pos=0}
+function permFor(n){return opt.sa?(perm[n]||(perm[n]=shuf([0,1,2,3]))):[0,1,2,3]}
+function qCard(n,m){
+var q=Q[n],s=ent(n),p=permFor(n),ans=m=="exam"?ex[n]:s.a,rev=m=="practice"&&s.a!==undefined,c=el("div","card"),top=el("div","top");
+top.appendChild(el("p","sec",S[sec(n)]));
+top.appendChild(btn(s.f?"Flagged":"Flag","flag"+(s.f?" on":""),function(){s.f=!s.f;save();render()}));
+c.appendChild(top);c.appendChild(el("p","q",(n+1)+". "+q[0]));
+p.forEach(function(idx,k){var b=el("button","opt"),cls="";
+if(rev){b.disabled=true;if(idx==q[2])cls=" ok";else if(idx==ans)cls=" bad"}else if(ans===idx)cls=" sel";
+b.className="opt"+cls;b.appendChild(el("b","",L[k]+"."));b.appendChild(el("span","",q[1][idx]));
+b.onclick=function(){if(m=="exam")ex[n]=idx;else{s.a=idx;save()}render()};c.appendChild(b)});
+if(rev){var w=el("div","why");w.appendChild(el("strong","",ans==q[2]?"Correct":"Not quite. The answer is "+L[p.indexOf(q[2])]+"."));w.appendChild(el("span","",q[3]));c.appendChild(w)}
+return c}
+function nav(i,len,set,last){var d=el("div","nav");d.appendChild(btn("← Back","go alt",function(){set(i-1)},i==0));d.appendChild(el("span","cnt",(i+1)+" of "+len));d.appendChild(last||btn("Next →","go",function(){set(i+1)},i==len-1));return d}
+function item(n,a){var q=Q[n],d=el("div","rev");d.appendChild(el("p","",(n+1)+". "+q[0]));d.appendChild(el("p","mute","Your answer: "+(a===undefined?"none yet":q[1][a])));var c=el("p","","Correct: "+q[1][q[2]]);c.style.fontWeight="600";d.appendChild(c);d.appendChild(el("p","",q[3]));return d}
+function exl(){return Q.map(function(q,n){return n}).filter(function(n){return ch<0||sec(n)==ch})}
+function chips(c){var r=el("div","tabs");["All chapters","Prerequisites","Chapter 1","Chapter 2","Chapter 3"].forEach(function(t,k){r.appendChild(btn(t,"tab"+(ch==k-1?" on":""),function(){ch=k-1;perm={};edone=false;epos=0;armed=false;build();render()}))});c.appendChild(r)}
+function practice(c){
+var r=el("div","row");
+[["unseen","Unseen first"],["sq","Shuffle questions"],["sa","Shuffle answers"]].forEach(function(t){var l=el("label","tog"),i=el("input");i.type="checkbox";i.checked=opt[t[0]];i.onchange=function(){opt[t[0]]=i.checked;if(t[0]=="sa")perm={};build();render()};l.appendChild(i);l.appendChild(document.createTextNode(" "+t[1]));r.appendChild(l)});
+r.appendChild(btn(armed?"Tap again to confirm reset":"Reset progress","link",function(){if(armed){st={};ex={};edone=false;epos=0;perm={};save();build();armed=false}else armed=true;render()}));
+c.appendChild(r);c.appendChild(qCard(ord[pos],"practice"));c.appendChild(nav(pos,ord.length,function(v){pos=v;armed=false;render()}))}
+function exam(c){
+if(edone){var E=exl(),sc=0,ms=[];E.forEach(function(n){if(ex[n]===Q[n][2])sc++;else ms.push(n)});
+var d=el("div","card");d.appendChild(el("p","sec","Exam result"));d.appendChild(el("p","score",sc+" / "+E.length));d.appendChild(el("p","",sc*3+" of "+E.length*3+" points ("+Math.round(sc/E.length*100)+"%)."));
+if(ms.length)d.appendChild(el("h2","","Questions to review"));ms.forEach(function(n){d.appendChild(item(n,ex[n]))});
+d.appendChild(btn("Retake exam","go",function(){ex={};epos=0;edone=false;render()}));c.appendChild(d);return}
+var E=exl(),got=E.filter(function(n){return ex[n]!==undefined}).length;c.appendChild(el("p","mute","Exam mode: no feedback until you submit. "+got+" of "+E.length+" answered."));
+c.appendChild(qCard(E[epos],"exam"));
+var last=epos==E.length-1?btn("Submit exam","go",function(){E.forEach(function(n){if(ex[n]!==undefined)ent(n).a=ex[n]});save();edone=true;render()}):null;
+c.appendChild(nav(epos,E.length,function(v){epos=v;render()},last))}
+function tools(c){
+var q=Q[fc];c.appendChild(el("h2","","Flashcards"));
+var f=el("button","fcard");f.appendChild(el("p","sec",flip?"Answer":S[sec(fc)]));f.appendChild(el("p","q",flip?q[1][q[2]]:(fc+1)+". "+q[0]));if(flip)f.appendChild(el("p","",q[3]));
+f.onclick=function(){flip=!flip;render()};c.appendChild(f);
+var d=el("div","nav");d.appendChild(btn("← Previous","go alt",function(){fc=(fc+Q.length-1)%Q.length;flip=false;render()}));d.appendChild(el("span","cnt","Tap the card to flip"));d.appendChild(btn("Next →","go",function(){fc=(fc+1)%Q.length;flip=false;render()}));c.appendChild(d);
+c.appendChild(el("h2","","Formula sheet"));var u=el("ul","fm");F.forEach(function(t){u.appendChild(el("li","",t))});c.appendChild(u)}
+function review(c){
+var ms=[],fl=[];Q.forEach(function(q,n){var s=st[n]||{};if(s.a!==undefined&&s.a!==q[2])ms.push(n);if(s.f)fl.push(n)});
+[["Missed ("+ms.length+")",ms],["Flagged ("+fl.length+")",fl]].forEach(function(g){c.appendChild(el("h2","",g[0]));if(!g[1].length)c.appendChild(el("p","mute","Nothing here yet."));
+g[1].forEach(function(n){var d=item(n,(st[n]||{}).a);d.appendChild(btn("Practice this question","go alt",function(){mode="practice";pos=ord.indexOf(n);render()}));c.appendChild(d)})})}
+function render(){
+var a=document.getElementById("app");a.innerHTML="";var seen=0,ok=0,miss=0,fl=0;
+Q.forEach(function(q,n){var s=st[n]||{};if(s.a!==undefined){seen++;if(s.a===q[2])ok++;else miss++}if(s.f)fl++});
+var g=el("div","stats");[[seen+" / "+Q.length,"Questions seen"],[seen?Math.round(ok/seen*100)+"%":"–","Accuracy"],[miss,"In your missed pile"],[fl,"Flagged for review"]].forEach(function(x){var d=el("div","stat");d.appendChild(el("b","",String(x[0])));d.appendChild(el("span","",x[1]));g.appendChild(d)});a.appendChild(g);
+var pb=el("div","bar");pb.setAttribute("role","progressbar");pb.setAttribute("aria-valuemin","0");pb.setAttribute("aria-valuemax",Q.length);pb.setAttribute("aria-valuenow",seen);var f=el("div","fill");f.style.width=Math.round(seen/Q.length*100)+"%";pb.appendChild(f);a.appendChild(pb);
+var t=el("div","tabs");[["practice","Practice Test"],["exam","Exam Mode"],["tools","Study Tools"],["review","My Review"]].forEach(function(x){t.appendChild(btn(x[1],"tab"+(mode==x[0]?" on":""),function(){mode=x[0];armed=false;render()}))});a.appendChild(t);
+var c=el("div","");if(mode=="practice"||mode=="exam")chips(c);({practice:practice,exam:exam,tools:tools,review:review})[mode](c);a.appendChild(c)}
+build();render();
+</script>
+</body>
+</html>
